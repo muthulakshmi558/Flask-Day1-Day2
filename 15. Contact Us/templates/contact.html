@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact Us</title>
+</head>
+<body>
+  <h2>📩 Contact Us</h2>
+
+  {% for msg in flash_messages %}
+    <p style="color: green;">{{ msg }}</p>
+  {% endfor %}
+
+  <form method="POST" action="/submit?source=homepage">
+    <label>Name:</label><br>
+    <input type="text" name="name" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <label>Message:</label><br>
+    <textarea name="message" required></textarea><br><br>
+
+    <label>Department:</label><br>
+    <select name="department">
+      <option value="support">Support</option>
+      <option value="sales">Sales</option>
+      <option value="hr">HR</option>
+    </select><br><br>
+
+    <button type="submit">Send</button>
+  </form>
+</body>
+</html>

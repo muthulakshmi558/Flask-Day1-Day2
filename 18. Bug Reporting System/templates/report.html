@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head><title>Report a Bug</title></head>
+<body>
+  <h2>🐞 Report a Bug</h2>
+  <form method="POST" action="/submit-report">
+    <label>Title:</label><br>
+    <input type="text" name="title" required><br><br>
+
+    <label>Description:</label><br>
+    <textarea name="description" required></textarea><br><br>
+
+    <label>Priority:</label><br>
+    <select name="priority" required>
+      <option>Low</option>
+      <option>Medium</option>
+      <option>High</option>
+    </select><br><br>
+
+    <button type="submit">Submit Bug</button>
+  </form>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head><title>All Bugs</title></head>
+<body>
+  <h2>🐛 Bug Reports {% if filter %} - Priority: {{ filter|capitalize }}{% endif %}</h2>
+
+  <form method="GET">
+    <label>Filter by Priority:</label>
+    <select name="priority">
+      <option value="">All</option>
+      <option>Low</option>
+      <option>Medium</option>
+      <option>High</option>
+    </select>
+    <button type="submit">Apply</button>
+  </form>
+
+  <ul>
+    {% for bug in bugs %}
+      <li>
+        <strong>{{ bug.title }}</strong> ({{ bug.priority }})
+        — <a href="/bug/{{ bug.id }}">View</a>
+      </li>
+    {% endfor %}
+  </ul>
+</body>
+</html>

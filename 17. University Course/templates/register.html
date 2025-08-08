@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head><title>Course Registration</title></head>
+<body>
+  <h2>📝 Register for a Course</h2>
+
+  <form method="POST">
+    <label>Student Name:</label><br>
+    <input type="text" name="name" required><br><br>
+
+    <label>Course:</label><br>
+    <select name="course" required>
+      {% for c in courses %}
+        <option value="{{ c.code }}">{{ c.code }} - {{ c.title }}</option>
+      {% endfor %}
+    </select><br><br>
+
+    <button type="submit">Register</button>
+  </form>
+</body>
+</html>

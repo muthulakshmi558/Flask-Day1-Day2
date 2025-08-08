@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head><title>Courses</title></head>
+<body>
+  <h2>🎓 Available Courses</h2>
+
+  <form method="GET">
+    <label>Filter by Department:</label>
+    <input type="text" name="dept" placeholder="e.g., CS">
+    <button type="submit">Filter</button>
+  </form>
+
+  <ul>
+    {% for course in courses %}
+      <li>{{ course.code }} - {{ course.title }} ({{ course.dept }})</li>
+    {% endfor %}
+  </ul>
+
+  <a href="/register">Register for a Course</a>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head><title>Mood Logs</title></head>
+<body>
+  <h2> Mood Logs {% if filter %}(Filtered by: {{ filter }}){% endif %}</h2>
+  {% if entries %}
+    <ul>
+      {% for entry in entries %}
+        <li><strong>{{ entry.name }}</strong> felt <em>{{ entry.mood }}</em>: {{ entry.reason }}</li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>No mood entries found.</p>
+  {% endif %}
+  <a href="/log-mood">← Back to Log</a>
+</body>
+</html>

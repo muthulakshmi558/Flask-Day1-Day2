@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head><title>Log Mood</title></head>
+<body>
+  <h2>📝 Daily Mood Log</h2>
+  <form method="POST" action="/mood-result">
+    Name: <input type="text" name="name" required><br><br>
+    Mood:
+    <select name="mood" required>
+      <option>Happy</option>
+      <option>Sad</option>
+      <option>Angry</option>
+      <option>Relaxed</option>
+    </select><br><br>
+    Reason:<br>
+    <textarea name="reason" rows="3" cols="30" required></textarea><br><br>
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
